@@ -29,7 +29,7 @@
 
 ## 4. Release Verification
 
-- [ ] 4.1 Export the pack and run L3 and L4 on the staging stack (`scripts/smoke.sh`, `scripts/persist-test.sh`, `scripts/restore-drill.sh` with `COMPOSE_FILE=compose.yaml:compose.staging.yaml`). Confirm a clean working tree afterwards, with no `dist/` or runtime data staged. (verify: L1, L2, L3, L4)
+- [x] 4.1 Export the pack and run L3 and L4 on the staging stack (`scripts/smoke.sh`, `scripts/persist-test.sh`, `scripts/restore-drill.sh` with `COMPOSE_FILE=compose.yaml:compose.staging.yaml`). Confirm a clean working tree afterwards, with no `dist/` or runtime data staged. (verify: L1, L2, L3, L4)
 - [ ] 4.2 On staging, at least two players run the full `docs/acceptance-checklist.md`, including the extended keybind item, with fresh profiles in both Modrinth App and Prism Launcher. (verify: L5, confirmed by human)
 
 ## Workflow follow-up
