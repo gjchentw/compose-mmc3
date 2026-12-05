@@ -13,7 +13,7 @@
 
 ## 2. Pack Key Bindings (GREEN)
 
-- [ ] 2.1 Change the pack's key bindings:
+- [x] 2.1 Change the pack's key bindings:
   - Re-confirm from the pinned jars (Iris 1.8.14, Traveler's Backpack 10.1.40) that the binding ids `iris.keybind.reload` and `key.travelersbackpack.cycle_tool` exist and default to `R` and `Z`.
   - Add `key_iris.keybind.reload:key.keyboard.unknown` and `key_key.travelersbackpack.cycle_tool:key.keyboard.grave.accent` to `pack/options.txt`.
 
