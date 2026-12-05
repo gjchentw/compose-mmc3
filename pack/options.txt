@@ -7,3 +7,5 @@ biomeBlendRadius:2
 renderClouds:"fast"
 maxFps:120
 key_gui.xaero_new_waypoint:key.keyboard.n
+key_iris.keybind.reload:key.keyboard.unknown
+key_key.travelersbackpack.cycle_tool:key.keyboard.grave.accent
