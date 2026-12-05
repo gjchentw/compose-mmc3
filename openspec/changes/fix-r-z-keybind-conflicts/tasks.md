@@ -21,7 +21,7 @@
 
 ## 3. Player Documentation
 
-- [ ] 3.1 Update `docs/play-guide.md`:
+- [x] 3.1 Update `docs/play-guide.md`:
   - Add two rows to the key table: `Z` (hold to enlarge the minimap, Xaero's Minimap) and the grave accent key (the key left of `1`; backpack tool quick-swap, moved from `Z` to avoid the minimap conflict).
   - Extend the troubleshooting step about key conflicts: after an update, compare Options → Controls → Key Binds with the key table. Modrinth App's game settings sync can bring back old bindings; turn the sync off for the profile or rebind by hand.
 

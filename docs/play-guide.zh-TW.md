@@ -44,6 +44,8 @@
 | `N` | 新增小地圖路徑點*（已從 `B` 移開，避免與背包衝突）* | Xaero's Minimap |
 | `M` | 開啟全螢幕世界地圖 | Xaero's World Map |
 | `R` | 翻滾閃避 | Combat Roll |
+| `Z` | 放大小地圖（按住） | Xaero's Minimap |
+| `` ` ``（`1` 左邊的鍵） | 背著背包時快速切換背包工具*（已從 `Z` 移開，避免與小地圖衝突）* | Traveler's Backpack |
 | `E` | 開啟背包與 EMI 配方搜尋 | Minecraft / EMI |
 | `U` | 查看物品用途（游標指在 EMI 物品上） | EMI |
 
@@ -60,4 +62,4 @@
 - **法術或 RPG 技能無法施放**：
   1. 確認已透過 **Spell Binding Table** 將法術綁定在法術書上，且手持對應職業的法杖或武器。
   2. 確認背包內有足夠的對應**符文（Runes）**。
-  3. 到 **Options → Controls → Key Binds** 檢查 *Spell Engine* 與 *Combat Roll* 的按鍵是否有被其他自訂按鍵覆蓋。
+  3. 到 **Options → Controls → Key Binds** 檢查 *Spell Engine* 與 *Combat Roll* 的按鍵是否有被其他自訂按鍵覆蓋。如果更新模組包後，仍有按鍵會同時觸發兩個動作，請在該處對照上方的[常用按鍵](#常用按鍵)表檢查設定。Modrinth App 的遊戲設定同步可能會把你舊的按鍵設定帶回來：請關閉這個設定檔的同步，或手動重新設定按鍵。

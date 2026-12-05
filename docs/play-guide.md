@@ -44,6 +44,8 @@ Allocate **4 GB minimum**, **6 GB recommended**, and **no more than 8 GB** to Mi
 | `N` | Create New Waypoint *(moved from `B` to avoid backpack conflict)* | Xaero's Minimap |
 | `M` | Open Fullscreen World Map | Xaero's World Map |
 | `R` | Combat Roll dodge | Combat Roll |
+| `Z` | Enlarge the minimap (hold) | Xaero's Minimap |
+| `` ` `` (the key left of `1`) | Backpack tool quick-swap while wearing a backpack *(moved from `Z` to avoid minimap conflict)* | Traveler's Backpack |
 | `E` | Inventory & EMI recipe search | Minecraft / EMI |
 | `U` | Show item uses (hover in EMI) | EMI |
 
@@ -60,4 +62,4 @@ Allocate **4 GB minimum**, **6 GB recommended**, and **no more than 8 GB** to Mi
 - **Spells or RPG abilities do not cast**:
   1. Confirm you bound spells onto your Spell Book at a **Spell Binding Table** and are holding a compatible class weapon/staff.
   2. Confirm you have the required **Runes** in your inventory.
-  3. Check **Options → Controls → Key Binds** under *Spell Engine* and *Combat Roll* to make sure no custom key conflicts were introduced.
+  3. Check **Options → Controls → Key Binds** under *Spell Engine* and *Combat Roll* to make sure no custom key conflicts were introduced. If a key still triggers two actions after you update the pack, compare your bindings there with the [key table](#keys-worth-knowing). Modrinth App's game settings sync can bring back your old bindings: turn the sync off for this profile, or rebind the keys by hand.
