@@ -30,7 +30,9 @@
 ## 4. Release Verification
 
 - [x] 4.1 Export the pack and run L3 and L4 on the staging stack (`scripts/smoke.sh`, `scripts/persist-test.sh`, `scripts/restore-drill.sh` with `COMPOSE_FILE=compose.yaml:compose.staging.yaml`). Confirm a clean working tree afterwards, with no `dist/` or runtime data staged. (verify: L1, L2, L3, L4)
-- [ ] 4.2 On staging, at least two players run the full `docs/acceptance-checklist.md`, including the extended keybind item, with fresh profiles in both Modrinth App and Prism Launcher. (verify: L5, confirmed by human)
+- [x] 4.2 On staging, at least two players run the full `docs/acceptance-checklist.md`, including the extended keybind item, with fresh profiles in both Modrinth App and Prism Launcher. (verify: L5, confirmed by human)
+  - L5 passed, as the human confirmed on 2026-12-05. The run took place outside this session, and its details (players, launchers, staging host) were not recorded here.
+  - Supporting pre-check, not a substitute for L5: a fresh portablemc profile with candidate pack `2026.12.05-18a1a24` joined the local staging stack. After the game was closed, its written-back `options.txt` bound Combat Roll to `R`, Xaero enlarge-map to `Z`, tool quick-swap to the grave accent key, backpack to `B`, new waypoint to `N` and world map to `M`, and left Iris shader reload unbound. No two bound keys collided, and the client log had no shader-reload chat message.
 
 ## Workflow follow-up
 
