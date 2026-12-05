@@ -20,7 +20,7 @@ Human acceptance run required before merging any change to the pack or Compose s
 - [ ] **Server restart**: Administrator runs `docker compose stop && docker compose up -d`; server exits cleanly and players reconnect without errors.
 - [ ] **World persistence**: Blocks placed and inventory items acquired before the restart remain intact after the restart.
 - [ ] **External network reachability**: At least one player connects from outside the host's local network.
-- [ ] **Fresh profile defaults & keybinds**: Fresh profile starts with render distance 10, simulation distance 6, 120 FPS cap; pressing `B` opens Traveler's Backpack without opening Xaero's waypoint dialog; `N` opens Xaero's New Waypoint; `M` opens Xaero's World Map; `R` performs Combat Roll. Keybinds remain intact after closing and relaunching.
+- [ ] **Fresh profile defaults & keybinds**: Fresh profile starts with render distance 10, simulation distance 6, 120 FPS cap; pressing `B` opens Traveler's Backpack without opening Xaero's waypoint dialog; `N` opens Xaero's New Waypoint; `M` opens Xaero's World Map; `R` performs Combat Roll and Iris posts no shader-reload chat message; while wearing a Traveler's Backpack, holding `Z` enlarges Xaero's Minimap without opening the backpack tool quick-swap, and the grave accent key (left of `1`) opens the backpack tool quick-swap. Keybinds remain intact after closing and relaunching.
 
 ## Gameplay checks (MMC3)
 
